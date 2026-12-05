@@ -204,6 +204,40 @@ Learning networking fundamentals, routing, switching, firewall technologies, and
 <tr>
 <td width="50%" valign="top">
 
+### 🏪 YourPOS – Point of Sale System
+
+An offline-first Point of Sale application for Windows and Android, designed for checkout, inventory management, sales tracking, and business analytics.
+
+**Key Features**
+- Offline-first local storage with SQLite.
+- POS checkout with barcode scanning support.
+- Inventory management with bulk Excel/CSV import and export.
+- Sales history and receipt printing.
+- Analytics dashboard for sales performance.
+- Built-in automatic updates.
+
+[View Repository](https://github.com/Orgpg/your_pos_releases) · [Latest Releases](https://github.com/Orgpg/your_pos_releases/releases/latest)
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 Modern Portfolio
+
+A personal portfolio website featuring modern UI, responsive layouts, and smooth interactions.
+
+[View Project](https://github.com/Orgpg/Modern-Portfolio)
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+</td>
+</tr>
+<td width="50%" valign="top">
+
 ### 🌐 Modern Portfolio
 
 A personal portfolio website featuring modern UI, responsive layouts, and smooth interactions.
