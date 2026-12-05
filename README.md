@@ -202,7 +202,7 @@ Learning networking fundamentals, routing, switching, firewall technologies, and
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 🏪 YourPOS – Point of Sale System
 
@@ -223,19 +223,8 @@ An offline-first Point of Sale application for Windows and Android, designed for
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 </td>
-<td width="50%" valign="top">
-
-### 🌐 Modern Portfolio
-
-A personal portfolio website featuring modern UI, responsive layouts, and smooth interactions.
-
-[View Project](https://github.com/Orgpg/Modern-Portfolio)
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-</td>
 </tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🌐 Modern Portfolio
