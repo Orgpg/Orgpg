@@ -65,8 +65,8 @@ An **offline-first POS application** for Windows and Android.
 - Built-in automatic updates
 
 <p>
-<a href="https://github.com/Orgpg/your_pos_releases"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="YourPOS repository" /></a>
-<a href="https://github.com/Orgpg/your_pos_releases/releases/latest"><img src="https://img.shields.io/badge/Download-Latest%20Release-238636?style=for-the-badge&logo=github" alt="Download YourPOS" /></a>
+<a href="https://github.com/Orgpg/your_pos_mm"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="YourPOS repository" /></a>
+<a href="https://github.com/Orgpg/your_pos_mm_releases/releases/latest"><img src="https://img.shields.io/badge/Download-Latest%20Release-238636?style=for-the-badge&logo=github" alt="Download YourPOS" /></a>
 </p>
 
 **Other Projects**
