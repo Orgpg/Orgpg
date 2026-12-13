@@ -90,23 +90,16 @@ An **offline-first POS application** for Windows and Android.
 
 ---
 
-## 📈 GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Orgpg&theme=tokyonight" alt="GitHub statistics" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Orgpg&theme=tokyonight" alt="GitHub statistics" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Orgpg&theme=tokyonight" alt="Top languages by repository" />
 
-<br/>
+<br/><br/>
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Orgpg&theme=tokyonight" alt="Top languages by repository" />
-
-<br/>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=Orgpg&theme=tokyonight&hide_border=true&border_radius=12&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak" />
-
-<br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Orgpg&bg_color=1A1B27&color=70A5FD&line=BF91F3&point=38BDAE&area=true&hide_border=true&radius=12&custom_title=Wai%20Phyo%20Aung%27s%20Contribution%20Graph" alt="GitHub contribution graph" />
+<img width="65%" src="https://streak-stats.demolab.com?user=Orgpg&theme=tokyonight&hide_border=true&border_radius=12&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak" />
 
 </div>
 
